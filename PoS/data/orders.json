@@ -1,0 +1,4 @@
+[
+  { "id": "api_ord_1", "business": "Test Restaurant", "orderNo": "KOT-API-0001", "orderType": "Dine-in", "table": "5", "note": "No chilli", "status": "New", "billed": false, "customerId": null, "createdBy": "Back-end sample", "items": [ { "productId": null, "name": "Ema Datshi", "qty": 2 }, { "productId": null, "name": "Red Rice (bowl)", "qty": 2 } ], "createdAt": "2026-11-19T08:00:00.000Z" },
+  { "id": "api_ord_2", "business": "Test Restaurant", "orderNo": "KOT-API-0002", "orderType": "Takeaway", "table": "", "note": "", "status": "New", "billed": false, "customerId": null, "createdBy": "Back-end sample", "items": [ { "productId": null, "name": "Chicken Momos (plate of 8)", "qty": 1 } ], "createdAt": "2026-11-19T08:10:00.000Z" }
+]
